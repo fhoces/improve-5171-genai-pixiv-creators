@@ -1,0 +1,19 @@
+switch	value	place in the paper	stated or open	note
+drop_ugoira	true	footnote 12 (page 9)	stated	animated images out before any count
+sample_start, sample_end	2021-04, 2023-03	section 2.3.1 and footnote 13	stated	the collected data run from April 2020 to June 2023 (section 2.2)
+launch_month	2022-10	section 2.3 and equation 2	stated	After AI = October 2022 or later
+pre window	2021-04 to 2022-09	Appendix B.1	stated	used for incumbency, illustrator class and main IP
+illustrator_share_strictly_above	0.5	section 2.3.2	stated	a creator at exactly half is a comic artist
+panel extent	first to last month with a post, zeros between	section 2.3.2 (example August to November 2022)	stated	months outside the span are not in the panel
+outcome	posts	Table 3 column 1	stated	nonai_posts gives column 2
+keep_ai_adopters	true	end of section 2.3.2; Table 3 title and its column 2 count	open	our reading: the text says the main analysis focuses on non-adopters; Table 3 says incumbents, and its column 2 has 931 fewer rows than column 1, which adopters kept can explain, as can creators with only pre-launch posts all marked as AI; the paper does not settle it
+post_ip_rule	most_tags_then_first	Appendix B.1	open	a post with tags of several series takes the series with most tags, ties to the first in tag order
+unmapped_fan_post	OtherIP	Appendix B.1	open	a fan-based post with no mapped tag
+main_ip_tie	earliest_post	section 2.3.2, Appendix B.1 step 4	open	ties between series go to the one posted first
+min_creators_per_ip	1000 (strictly more)	Appendix B.1 step 4, section 2.3.1	stated	creators counted by main IP among incumbents; Original always kept; 58 categories in the paper
+month_of_post	as_recorded	not stated	open	the calendar month printed in the timestamp (Pixiv shows Japan time)
+drop_singletons, drop_separated	true, true	not stated (Table 3 Nobs)	open	our reading (the default of ppmlhdfe; the authors' software is not named) for the unexplained gap between 7,392,832 incumbent creator-months (Table 1) and 7,186,593 (Table 3); it changes N, not the coefficient
+cluster	main_ip	Table 3 notes	stated
+small_sample	G_over_G1	not stated	open	software not named; option none
+tag tables (--ip-map)	file	Appendix B.1 steps 1 to 3	the step is a language-model step	the authors' checked tag-to-IP and IP-to-series tables are read as files; no model is called
+column names	illustId, userId, createDate, illustType, aiType, isOriginal, tags	section 2.2 lists fields only	open	guesses, mapped in settings.json

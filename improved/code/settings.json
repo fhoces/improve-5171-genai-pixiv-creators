@@ -1,0 +1,41 @@
+{
+  "_about": "Every choice of the chain, with its place in the paper (NBER Working Paper 34733, January 2026). Change a value here or with --set key=value on the command line. The list with reasons is out/choices.tsv and log/frozen.txt.",
+
+  "posts_file": "posts.csv",
+  "tag_ip_file": "tag_ip.tsv",
+  "ip_series_file": "ip_series.tsv",
+
+  "columns": {
+    "_about": "Names of the columns of the authors' post file are not printed (section 2.2 lists the fields only). These are guesses; map them to the real names.",
+    "post_id": "illustId",
+    "user_id": "userId",
+    "timestamp": "createDate",
+    "category": "illustType",
+    "ai_flag": "aiType",
+    "original_flag": "isOriginal",
+    "tags": "tags"
+  },
+  "category_codes": {"illustration": "0", "comic": "1", "ugoira": "2"},
+  "ai_flag_value": "2",
+  "original_flag_value": "1",
+  "tag_separator": "|",
+
+  "drop_ugoira": true,
+  "sample_start": "2021-04",
+  "sample_end": "2023-03",
+  "launch_month": "2022-10",
+  "illustrator_share_strictly_above": 0.5,
+  "outcome": "posts",
+  "keep_ai_adopters": true,
+  "ai_adopter_share_strictly_above": 0.5,
+  "post_ip_rule": "most_tags_then_first",
+  "unmapped_fan_post": "OtherIP",
+  "main_ip_tie": "earliest_post",
+  "min_creators_per_ip": 1000,
+  "month_of_post": "as_recorded",
+  "drop_singletons": true,
+  "drop_separated": true,
+  "cluster": "main_ip",
+  "small_sample": "G_over_G1",
+  "tolerance": 1e-10
+}

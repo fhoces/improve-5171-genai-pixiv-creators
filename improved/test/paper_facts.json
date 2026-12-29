@@ -1,0 +1,10 @@
+{
+  "_about": "Facts stated in the paper (NBER Working Paper 34733), for the tests only. Not read by code/.",
+  "sample_start": "2021-04",
+  "sample_end": "2023-03",
+  "launch_month": "2022-10",
+  "min_creators_per_ip": 1000,
+  "illustrator_rule": "share of illustrations among pre-launch posts strictly above 0.5",
+  "printed_main_number": {"place": "Table 3, Panel A, column 1", "coefficient": -0.107, "se": 0.029, "nobs": 7186593,
+                          "note": "for a run on the authors' data only; never compared with a made-up run"}
+}

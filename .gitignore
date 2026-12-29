@@ -1,0 +1,12 @@
+__pycache__/
+*.pdf
+*.zip
+improved/test/fake_small/
+improved/test/fake_large/
+improved/test/t5171-*/
+improved/test/plant-*/
+improved/out/main.json
+improved/out/main.txt
+improved/inputs/*.csv
+improved/inputs/*.tsv
+!improved/inputs/SOURCES.tsv

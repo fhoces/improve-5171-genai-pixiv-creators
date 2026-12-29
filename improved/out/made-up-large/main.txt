@@ -1,0 +1,18 @@
+Illustrator x After AI (Table 3, Panel A, column 1 on the authors' data; here on the files given)
+coefficient_illustrator_x_after	-0.22032742864289234
+clustered_se	0.008796013625121987
+percent_effect_100_exp_b_minus_1	-19.774392666430273
+incidence_rate_ratio_exp_b	0.8022560733356973
+n_obs	91117
+n_creator_months_before_drops	91423
+clusters	3
+pseudo_r2	0.22624698034142254
+iterations	5
+outcome	posts
+posts_read	650055
+posts_in_window_incumbents	393599
+incumbents	8729
+illustrators	7602
+comic_artists	1127
+ip_categories	3
+creator_months	91423

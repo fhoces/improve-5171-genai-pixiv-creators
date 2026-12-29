@@ -1,0 +1,20 @@
+Planted errors, each in a copy of code/, tests run on the copy
+caught	P1 launch month November 2022	T1 setting launch_month; T2 panel small; T2 panel large; T3 rows before drops; T3 rows after drops; T4 coefficient vs statsmodels; T4 clustered SE (no correction) vs statsmodels; T4 clustered SE x sqrt(G/(G-1)); T5 percent effect; T5 rate ratio
+caught	P2 illustrators and comic artists swapped	T2 panel small; T2 panel large; T4 coefficient vs statsmodels; T5 percent effect; T5 rate ratio; T6 planted effect (large file)
+caught	P3 months with no posts dropped	T2 panel small; T2 panel large; T3 rows before drops; T3 rows after drops; T4 coefficient vs statsmodels; T4 clustered SE (no correction) vs statsmodels; T4 clustered SE x sqrt(G/(G-1)); T5 percent effect; T5 rate ratio
+caught	P4 rate ratio exp(b) reported as the coefficient	T4 coefficient vs statsmodels; T6 planted effect (large file)
+caught	P5 coefficient reported as the percent effect	T5 percent effect
+caught	P6 clustering missing (robust by observation)	T4 clustered SE (no correction) vs statsmodels; T4 clustered SE x sqrt(G/(G-1))
+caught	P7 creator at exactly 50 percent classed as illustrator	T2 panel small; T2 panel large; T4 coefficient vs statsmodels; T4 clustered SE (no correction) vs statsmodels; T4 clustered SE x sqrt(G/(G-1)); T5 percent effect; T5 rate ratio
+caught	P8 sample start not applied (April 2020 on)	T2 panel small; T2 panel large; T3 rows before drops; T3 rows after drops; T4 coefficient vs statsmodels; T4 clustered SE (no correction) vs statsmodels; T4 clustered SE x sqrt(G/(G-1)); T5 percent effect; T5 rate ratio
+caught	P9 entrants kept (taken as illustrators)	T2 panel small; T2 panel large; T3 rows before drops; T3 rows after drops; T4 coefficient vs statsmodels; T4 clustered SE (no correction) vs statsmodels; T4 clustered SE x sqrt(G/(G-1)); T5 percent effect; T5 rate ratio
+caught	P10 ugoira kept, counted as illustrations	T2 panel small; T2 panel large; T4 coefficient vs statsmodels; T4 clustered SE (no correction) vs statsmodels; T4 clustered SE x sqrt(G/(G-1)); T5 percent effect; T5 rate ratio
+caught	P11 main IP from all posts, not pre-launch posts	T2 panel small; T2 panel large; T4 coefficient vs statsmodels; T4 clustered SE (no correction) vs statsmodels; T4 clustered SE x sqrt(G/(G-1)); T5 percent effect; T5 rate ratio
+caught	Q1 panel spans the whole window, not first to last post	T2 panel small; T2 panel large; T3 rows before drops; T3 rows after drops; T4 coefficient vs statsmodels; T4 clustered SE (no correction) vs statsmodels; T4 clustered SE x sqrt(G/(G-1)); T5 percent effect; T5 rate ratio
+caught	Q2 IP cut with >= instead of >	T2 panel small; T4 coefficient vs statsmodels; T4 clustered SE (no correction) vs statsmodels; T4 clustered SE x sqrt(G/(G-1)); T5 percent effect; T5 rate ratio
+caught	Q3 month taken in UTC, stamps are Japan time	T2 panel small; T2 panel large; T3 rows before drops; T3 rows after drops; T4 coefficient vs statsmodels; T4 clustered SE (no correction) vs statsmodels; T4 clustered SE x sqrt(G/(G-1)); T5 percent effect; T5 rate ratio
+caught	Q4 drops of singletons and all-zero groups done once, not repeated	T7 repeated drops (hand-made panel)
+caught	Q5 illustrator share from all window posts, not pre-launch posts	T2 panel small; T2 panel large; T4 coefficient vs statsmodels; T4 clustered SE (no correction) vs statsmodels; T4 clustered SE x sqrt(G/(G-1)); T5 percent effect; T5 rate ratio
+caught	Q6 small-sample factor applied to the standard error, not the variance	T4 clustered SE x sqrt(G/(G-1))
+caught	Q7 IP size counted by any pre-launch post in the series, not by main IP	T2 panel small; T2 panel large; T3 rows after drops; T4 coefficient vs statsmodels; T4 clustered SE (no correction) vs statsmodels; T4 clustered SE x sqrt(G/(G-1)); T5 percent effect; T5 rate ratio
+total	18 planted, 0 not caught

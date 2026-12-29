@@ -1,0 +1,18 @@
+Checks on made-up files (no number here is a number of the paper)
+passed	T1 setting sample_start	settings 2021-04, paper 2021-04
+passed	T1 setting sample_end	settings 2023-03, paper 2023-03
+passed	T1 setting launch_month	settings 2022-10, paper 2022-10
+passed	T1 setting min_creators_per_ip	settings 1000, paper 1000
+passed	T1 setting illustrator rule	strictly above 0.5
+passed	T2 panel small	cells ours 3052, reference 3052, cells that differ 0
+passed	T2 panel large	cells ours 91423, reference 91423, cells that differ 0
+passed	T3 rows before drops	ours 3052, reference 3052
+passed	T3 rows after drops	ours 3044, reference 3044
+passed	T4 coefficient vs statsmodels	ours -0.26791692, statsmodels -0.26791692
+passed	T4 clustered SE (no correction) vs statsmodels	ours 0.02635319, statsmodels 0.02635319
+passed	T4 clustered SE x sqrt(G/(G-1))	ours 0.02846470, statsmodels x factor 0.02846470 (G=7)
+passed	T5 percent effect	ours -23.502867, from statsmodels -23.502867
+passed	T5 rate ratio	ours 0.76497133, from statsmodels 0.76497133
+passed	T6 planted effect (large file)	ours -0.2203, planted -0.2500, band 0.06
+passed	T7 repeated drops (hand-made panel)	rows kept ours 4, expected 4
+total	16 checks, 0 failed

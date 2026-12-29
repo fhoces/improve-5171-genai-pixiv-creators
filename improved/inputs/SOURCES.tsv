@@ -1,0 +1,4 @@
+file	public address	date	sha256
+posts.csv (Pixiv post records, April 2020 to June 2023)	none: collected by the authors in December 2023, not published	-	-
+tag_ip.tsv (tag to IP title, Appendix B.1 steps 1 and 2)	none: made by the authors with language models and checked by hand, not published	-	-
+ip_series.tsv (IP title to series, Appendix B.1 step 3)	none: made by the authors, not published	-	-

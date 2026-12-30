@@ -5,8 +5,8 @@
 | Study | Does Generative AI Crowd Out Human Creators? Evidence from Pixiv |
 | Authors | Sueyoul Kim, Ginger Zhe Jin and Eungik Lee, 2026 |
 | Version used | NBER Working Paper 34733, January 2026, https://doi.org/10.3386/w34733 |
-| Census score before | 3 of 7: the method is described in detail (all posts of an illustration platform collected by the authors, a monthly panel of creators, a Poisson difference in differences with its fixed effects); no code or data published |
-| Census score after | 4 of 7: code written from the paper, from post records to the main estimate, tested on made-up files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: the method is described in detail (all posts of an illustration platform collected by the authors, a monthly panel of creators, a Poisson difference in differences with its fixed effects); no code or data published |
+| Census score after | 3 of 6: code written from the paper, from post records to the main estimate, tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 5.56 dollars at API list prices: 2.68 for the searches, the code and its checks and 2.88 for the second check and this repository |
